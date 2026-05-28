@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891152007789",
+    "project_id": "one-finger-heist",
+    "storage_bucket": "one-finger-heist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891152007789:android:269a82bca4920382f63564",
+        "android_client_info": {
+          "package_name": "com.example.one_finger_heist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxbKt2o0xuxWBmem27gk1PdFpMJh_t69U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

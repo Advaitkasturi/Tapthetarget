@@ -1,0 +1,62 @@
+name: one_finger_heist
+description: A stealth heist game
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flame: ^1.23.0
+  sensors_plus: ^4.0.2
+  flame_audio: ^2.0.0
+
+
+  firebase_core: ^2.30.0
+  firebase_auth: ^4.17.0
+  cloud_firestore: ^4.15.0
+
+  google_sign_in: ^6.2.1
+  shared_preferences: ^2.2.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/objects/
+    - assets/images/characters/
+    - assets/icon/          
+    - assets/icon/logo.png  
+    - assets/images/backgrounds/
+    - assets/images/game_bg.png
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+ 
+
+
+# ✅ Launcher Icon Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/logo.png"
+  min_sdk_android: 21
+
+
+# ✅ Splash Screen Configuration
+flutter_native_splash:
+  color: "#000000"
+  image: assets/icon/logo.png
+  android: true
+  ios: true
+  android_gravity: center
+  ios_content_mode: center
